@@ -1,0 +1,12 @@
+AGENTS.md
+CLAUDE.md
+
+.claude
+.vscode
+
+*/__pycache__
+*/*/__pycache__
+
+
+output/*
+modal_data/*
